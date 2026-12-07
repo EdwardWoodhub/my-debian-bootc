@@ -228,7 +228,7 @@ RUN /usr/libexec/debian-bootc/ostree-layout \
 # -----------------------------------------------------------------------------
 # System monitoring, VM integration, and CLI utilities
 # -----------------------------------------------------------------------------
-ARG CLI_EXTRA_PKGS="btop htop fastfetch open-vm-tools tmux ncdu lsof pciutils usbutils dnsutils curl wget jq"
+ARG CLI_EXTRA_PKGS="btop curl dnsutils fastfetch git htop jq lsof ncdu open-vm-tools pciutils tmux usbutils wget"
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ${CLI_EXTRA_PKGS} \
     && systemctl enable open-vm-tools.service || true
