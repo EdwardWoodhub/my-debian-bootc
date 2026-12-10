@@ -571,6 +571,7 @@ jobs:
           repo_name: ${{ steps.repo.outputs.name }}
           apt_gpg_key: ${{ secrets.APT_GPG_KEY }}
           skip_pages: 'true'
+          carry_over: true
 
       - name: Generate APT repository index.html
         id: gen-index
@@ -580,7 +581,8 @@ jobs:
           APT_GPG_KEY: ${{ secrets.APT_GPG_KEY }}
         run: |
           set -euo pipefail
-          repo_dir=$(find "${RUNNER_TEMP:-/home/runner/work/_temp}" "${RUNNER_WORKSPACE:-/home/runner/work}" /tmp /var/tmp -type d -path "*/dists/trixie" 2>/dev/null | head -n 1 | sed "s|/dists/trixie$||" || true)
+          repo_dir=$(find "${RUNNER_TEMP:-/home/runner/work/_temp}" "${RUNNER_WORKSPACE:-/home/runner/work}" /tmp /var/tmp -type d -path "*/debs-cache" 2>/dev/null | head -n 1 | sed "s|/debs-cache$||" || true)
+          [ -z "${repo_dir}" ] && repo_dir=$(find "${RUNNER_TEMP:-/home/runner/work/_temp}" "${RUNNER_WORKSPACE:-/home/runner/work}" /tmp /var/tmp -type d -path "*/dists/trixie" 2>/dev/null | head -n 1 | sed "s|/dists/trixie$||" || true)
           if [ -z "${repo_dir}" ] || [ ! -d "${repo_dir}" ]; then
             echo "::error::Could not locate generated APT repository directory for ${REPO_NAME}"
             exit 1
