@@ -65,30 +65,30 @@ patches:
       - name: 0002-wireless-Add-Debian-wireless-regdb-certificates.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0002-wireless-Add-Debian-wireless-regdb-certificates.patch
         stage: common
-        sha256: 75e45ad38a61eae3fb35fb7c005317563c99af0f6ab6a4138fafabde4dd06a96
+        sha256: cae15bd5bfb3ecd291ccbefa0f1387aa9ebea03fbc16e40b7ff4e92026aeef21
         license: GPL-2.0-only
       - name: 0003-bridge-keep-MAC-of-first-assigned-port.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0003-bridge-keep-MAC-of-first-assigned-port.patch
         stage: common
-        sha256: 4cdc7c8b7624e819043018c1e4572412a31de5ab37cef69d7d19c99ababd2f5d
+        sha256: f5a614b9b54a7e72fbb594090bb1498321f0895ceeb49954081985693f0224b5
         license: GPL-2.0-only
       - name: 0006-net-core-downgrade-unregister_netdevice-refcount-lea.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0006-net-core-downgrade-unregister_netdevice-refcount-lea.patch
         stage: common
-        sha256: 06489a79e2d8bb370ae98fdd99ee64428dafcb131ba13a453c816b1265e26825
+        sha256: 8876f3127a0e19dba98ef0624234487e0adc678fbcbefd3ae867ec1fd8d61ea2
         license: GPL-2.0-only
       - name: 0007-Revert-fortify-Do-not-cast-to-unsigned-char.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0007-Revert-fortify-Do-not-cast-to-unsigned-char.patch
         stage: common
-        sha256: 2bf6da1f61ab7cd855790d7298386fcd216eeb8f493605341be4da2265d759bf
+        sha256: d0e80638173f7013ef90b95cd6b38c1039423dd5b6e7a09e81c5c4f60911a062
         license: GPL-2.0-only
       - name: 0008-kvm-xsave-set-mask-out-PKRU-bit-in-xfeatures-if-vCPU.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0008-kvm-xsave-set-mask-out-PKRU-bit-in-xfeatures-if-vCPU.patch
         stage: common
-        sha256: 91ce966760af2502f2bec70e66d6a0cbdc4941c985b5a195b99361e073d3d3bc
+        sha256: c2927c0866f80537604d1496e4d05ffe870277b737cea0e389e1c6953b7e52b8
         license: GPL-2.0-only
       - name: 0010-revert-memfd-improve-userspace-warnings-for-missing-.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0010-revert-memfd-improve-userspace-warnings-for-missing-.patch
         stage: common
-        sha256: fe67bf910c60021ca9a771f4473d0b5e6397c479ceb0a6a41f97aa0902940820
+        sha256: fbe9cc83d18dc2851c3afe0b3814a7c947382d3e9fb7a5c536e888d6736db885
         license: GPL-2.0-only
