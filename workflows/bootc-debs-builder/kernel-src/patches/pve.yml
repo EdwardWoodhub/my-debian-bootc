@@ -60,7 +60,7 @@ patches:
       - name: 0001-Make-mkcompile_h-accept-an-alternate-timestamp-strin.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0001-Make-mkcompile_h-accept-an-alternate-timestamp-strin.patch
         stage: common
-        sha256: fd83c9bb484501c0455f1040f9a0348f0334b10b12c998244459d63bf2a974de
+        sha256: dcfc60713fdd7790e7d3aca4aabc805ba88878f8fee0d7b5d57014dca7eb3d41
         license: GPL-2.0-only
       - name: 0002-wireless-Add-Debian-wireless-regdb-certificates.patch
         url: https://raw.githubusercontent.com/proxmox/pve-kernel/master/patches/kernel/0002-wireless-Add-Debian-wireless-regdb-certificates.patch
